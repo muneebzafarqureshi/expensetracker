@@ -2,6 +2,8 @@
 
 A small React app for tracking income and expenses. Add a transaction and the balance, income and expense totals update straight away.
 
+**[Open the live app](https://muneebzafarqureshi.github.io/expensetracker/)**
+
 ![Expense Tracker showing a balance, income and expense totals, and a transaction history](docs/screenshot.png)
 
 ## Features
