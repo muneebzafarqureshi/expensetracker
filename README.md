@@ -1,69 +1,62 @@
-#Test App
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Expense Tracker
 
-## Available Scripts
+A small React app for tracking income and expenses. Add a transaction and the balance, income and expense totals update straight away.
 
-In the project directory, you can run:
+![Expense Tracker showing a balance, income and expense totals, and a transaction history](docs/screenshot.png)
 
-### `yarn start`
+## Features
 
-Runs the app in the development mode.<br />
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- Add income (positive amounts) and expenses (negative amounts)
+- See your balance, total income and total expenses
+- Browse the transaction history, newest first
+- Hover over a transaction to delete it
 
-The page will reload if you make edits.<br />
-You will also see any lint errors in the console.
+Transactions are kept in memory, so they are cleared when you reload the page.
 
-### `yarn test`
+## Built with
 
-Launches the test runner in the interactive watch mode.<br />
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- [React 19](https://react.dev/), using the Context API and `useReducer` for state
+- [Vite](https://vite.dev/) for development and builds
+- [Vitest](https://vitest.dev/) and [Testing Library](https://testing-library.com/) for tests
+- [ESLint](https://eslint.org/) for linting
 
-### `yarn build`
+## Getting started
 
-Builds the app for production to the `build` folder.<br />
-It correctly bundles React in production mode and optimizes the build for the best performance.
+You need [Node.js](https://nodejs.org/) 24.15 or later (22.22.2 or later on the 22.x line also works).
 
-The build is minified and the filenames include the hashes.<br />
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/muneebzafarqureshi/expensetracker.git
+cd expensetracker
+npm install
+npm run dev
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Then open the address that Vite prints, usually http://localhost:5173.
 
-### `yarn eject`
+## Scripts
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+| Command           | What it does                             |
+| ----------------- | ---------------------------------------- |
+| `npm run dev`     | Starts the development server            |
+| `npm run build`   | Builds the app for production in `dist/` |
+| `npm run preview` | Serves the production build locally      |
+| `npm test`        | Runs the tests                           |
+| `npm run lint`    | Checks the code with ESLint              |
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Project structure
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+```
+src/
+├── components/   UI components
+├── context/      Global state: context provider and reducer
+├── App.jsx       App layout
+└── main.jsx      Entry point
+```
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+## Deployment
 
-## Learn More
+GitHub Actions audits, lints, tests and builds every pull request. Pushes to `master` are also deployed to GitHub Pages. For that, set **Settings → Pages → Source** to **GitHub Actions** once.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Author
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/code-splitting
-
-### Analyzing the Bundle Size
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size
-
-### Making a Progressive Web App
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app
-
-### Advanced Configuration
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/advanced-configuration
-
-### Deployment
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/deployment
-
-### `yarn build` fails to minify
-
-This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+[Muneeb Zafar Qureshi](https://github.com/muneebzafarqureshi)
